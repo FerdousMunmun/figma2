@@ -1,0 +1,130 @@
+/* All common css start */
+*{
+    margin:0;
+    padding: 0;
+    
+    
+}
+
+
+.container{
+    width: 1170px;
+    margin: 0 auto;
+}
+a {
+    text-decoration: none;
+}
+ul ol{
+    list-style-type: none;
+
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+/* All common css end */
+#headerpart{
+    
+   
+   
+    padding: 20px ;
+
+}
+ 
+    
+
+.logomenu{
+    display: flex;
+        justify-content: space-between;
+        align-items: center;
+}
+
+    .menu ul li a{
+        padding: 0 30px;
+        font-size: 18px;
+        font-weight: 500;
+         color: #181818;
+    }
+    .menu ul{
+        display: flex;
+    }
+    .menu ul li .btn{
+         padding: 10px 20px;
+        background: #5956E8;
+        border-radius: 5px;
+        color: white;
+        transition: .4;border: 2px solid #5956e8;
+        font-weight: 500;
+         transition: 0.5s;
+    }
+    .banneritem{
+        display:flex;
+    }
+    #bannerpart{
+         padding: 150px 30px;
+    background: url(../images/Banner\ Illustration.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background: #5956E8;
+    }
+       .bannertext h1{
+    font-size: 65px;
+    font-weight:700 ;
+    color: #FFFEFE;
+     padding-right: 50px;
+     padding-bottom: 25px;
+     line-height: 80px;
+     width: 500px;
+}
+ .bannertext p{
+    font-size: 16px;
+    font-weight:400 ;
+    color: #FFFEFE;
+    line-height: 27px;
+    width: 500px;
+    padding-bottom: 20px;
+
+ }
+  .bimg{
+   padding-left: 100px;
+    padding-bottom: 150px;
+ }
+ .bannertext a{
+    font-size: 18px;
+    font-weight: 400;
+    background: #FFFEFE;
+    padding: 10px 20px;
+    border-radius: 5px;
+     border: 2px solid #FFFEFE;
+  transition: 0.5s;
+   color: #5956e8;
+
+ }
+ .bannertext a :hover{
+    background: transparent;
+    color: #FFFEFE;
+ }
+    
+
+#servicepart{
+    padding: 150px ;
+    text-align: center;
+}
+.servicehead h2{
+    font-size: 40px;
+    font-weight:700 ;
+    color: #181818;
+    padding-bottom: 20px;
+    
+
+}
+.servicehead p{
+    font-size: 16px;
+    font-weight:400 ;
+    color: #181818;
+    line-height: 27px;
+      padding: 0px 325px;
+}
+    
